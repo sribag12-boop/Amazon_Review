@@ -72,4 +72,4 @@ The model was evaluated using:
 - `amazon_sentiment_model.pkl` – Saved trained model
 
 ## Author
-BCA Student | Machine Learning Project
+ Srija Bag | BCA Student | Machine Learning Project
