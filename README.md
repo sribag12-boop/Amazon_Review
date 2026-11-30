@@ -1,113 +1,75 @@
-{
- "cells": [
-  {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "ed885eb6-b53f-4613-9891-b9f2da7895cf",
-   "metadata": {},
-   "outputs": [],
-   "source": [
-    "# Amazon Review Sentiment Analysis\n",
-    "\n",
-    "## Project Overview\n",
-    "This project uses Machine Learning and Natural Language Processing (NLP) to analyze Amazon customer reviews and classify them as Positive or Negative.\n",
-    "\n",
-    "The model learns patterns from customer review text and predicts the sentiment of new reviews.\n",
-    "\n",
-    "## Objectives\n",
-    "- Analyze customer reviews.\n",
-    "- Preprocess and clean text data.\n",
-    "- Convert text into numerical features using TF-IDF.\n",
-    "- Train a Logistic Regression model.\n",
-    "- Evaluate model performance using Accuracy, F1-score, and Confusion Matrix.\n",
-    "- Predict sentiment for new customer reviews.\n",
-    "\n",
-    "## Dataset\n",
-    "The dataset contains Amazon customer reviews and ratings.\n",
-    "\n",
-    "Important columns used:\n",
-    "- `overall` – Customer rating.\n",
-    "- `review text` – Review written by the customer.\n",
-    "\n",
-    "Sentiment labels were created based on ratings:\n",
-    "- Rating 4 or 5 → Positive\n",
-    "- Rating 1 or 2 → Negative\n",
-    "- Rating 3 → Neutral (excluded from binary classification)\n",
-    "\n",
-    "## Technologies Used\n",
-    "- Python\n",
-    "- Pandas\n",
-    "- NumPy\n",
-    "- Matplotlib\n",
-    "- Scikit-learn\n",
-    "- Natural Language Processing (NLP)\n",
-    "- TF-IDF\n",
-    "- Logistic Regression\n",
-    "- Jupyter Notebook\n",
-    "\n",
-    "## Project Workflow\n",
-    "1. Load the dataset.\n",
-    "2. Explore the data.\n",
-    "3. Handle missing values.\n",
-    "4. Create sentiment labels from ratings.\n",
-    "5. Remove neutral reviews.\n",
-    "6. Clean and preprocess review text.\n",
-    "7. Split the data into training and testing sets.\n",
-    "8. Convert text into numerical features using TF-IDF.\n",
-    "9. Train the Logistic Regression model.\n",
-    "10. Evaluate the model.\n",
-    "11. Test the model using new reviews.\n",
-    "12. Save the trained model.\n",
-    "\n",
-    "## Model Evaluation\n",
-    "The model was evaluated using:\n",
-    "- Accuracy Score\n",
-    "- F1-Score\n",
-    "- Classification Report\n",
-    "- Confusion Matrix\n",
-    "\n",
-    "## Key Learning Outcomes\n",
-    "- Data cleaning and preprocessing.\n",
-    "- Text analysis using NLP techniques.\n",
-    "- TF-IDF feature extraction.\n",
-    "- Machine Learning model training.\n",
-    "- Model evaluation.\n",
-    "- Making predictions on new data.\n",
-    "\n",
-    "## Project Structure\n",
-    "```text\n",
-    "Amazon_Review_Sentiment_Analysis/\n",
-    "│\n",
-    "├── sentiment_analysis.ipynb\n",
-    "├── README.md\n",
-    "├── amazon_sentiment_model.pkl\n",
-    "└── screenshots/\n",
-    "```\n",
-    "\n",
-    "## Author\n",
-    "BCA Student | Machine Learning Project\n"
-   ]
-  }
- ],
- "metadata": {
-  "kernelspec": {
-   "display_name": "Python 3 (ipykernel)",
-   "language": "python",
-   "name": "python3"
-  },
-  "language_info": {
-   "codemirror_mode": {
-    "name": "ipython",
-    "version": 3
-   },
-   "file_extension": ".py",
-   "mimetype": "text/x-python",
-   "name": "python",
-   "nbconvert_exporter": "python",
-   "pygments_lexer": "ipython3",
-   "version": "3.13.5"
-  }
- },
- "nbformat": 4,
- "nbformat_minor": 5
-}
+# Amazon Review Sentiment Analysis
+
+## Project Overview
+This project uses Machine Learning and Natural Language Processing (NLP) to analyze Amazon customer reviews and classify them as Positive or Negative.
+
+The model learns patterns from customer review text and predicts the sentiment of new reviews.
+
+## Objectives
+- Analyze customer reviews.
+- Preprocess and clean text data.
+- Convert text into numerical features using TF-IDF.
+- Train a Logistic Regression model.
+- Evaluate model performance using Accuracy, F1-score, and Confusion Matrix.
+- Predict sentiment for new customer reviews.
+
+## Dataset
+The dataset contains Amazon customer reviews and ratings.
+
+Important columns used:
+- `overall` – Customer rating.
+- `review text` – Review written by the customer.
+
+Sentiment labels:
+- Rating 4 or 5 → Positive
+- Rating 1 or 2 → Negative
+- Rating 3 → Neutral (excluded from binary classification)
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- NLP
+- TF-IDF
+- Logistic Regression
+- Jupyter Notebook
+
+## Project Workflow
+1. Load the dataset.
+2. Explore the data.
+3. Handle missing values.
+4. Create sentiment labels.
+5. Remove neutral reviews.
+6. Clean and preprocess text.
+7. Split data into training and testing sets.
+8. Apply TF-IDF.
+9. Train Logistic Regression.
+10. Evaluate model performance.
+11. Test new reviews.
+12. Save the trained model.
+
+## Model Evaluation
+The model was evaluated using:
+- Accuracy Score
+- F1-Score
+- Classification Report
+- Confusion Matrix
+
+## Key Learning Outcomes
+- Data cleaning and preprocessing
+- NLP text processing
+- TF-IDF feature extraction
+- Machine Learning model training
+- Model evaluation
+- Sentiment prediction
+
+## Project Files
+- `sentiment_analysis.ipynb` – Project code and analysis
+- `README.md` – Project documentation
+- `amazon reviews.csv` – Dataset
+- `amazon_sentiment_model.pkl` – Saved trained model
+
+## Author
+BCA Student | Machine Learning Project
